@@ -1,1 +1,4 @@
-Welcome to the rest-mate wiki!
+**Rest Mate** помогает вам найти новых друзей, коллег и просто людей, имеющих схожие с вашими хобби, профессиональные интересы или предпочтения в туризме и путешествиях.
+***
+
+[Use-cases](https://github.com/vvhiterussian/rest-mate/wiki/Use-cases)
